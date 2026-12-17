@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Smart Civic Reporter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Smart Civic Issue Reporter</h1>
+    <p>Admin Dashboard</p>
+</header>
+
+<div class="container">
+
+    <div class="card" id="loginSection">
+        <h2>Admin Login</h2>
+
+        <label>Username</label>
+        <input type="text" id="adminUsername" placeholder="Enter username">
+
+        <label>Password</label>
+        <input type="password" id="adminPassword" placeholder="Enter password">
+
+        <button onclick="adminLogin()">Login</button>
+        <p id="loginMessage"></p>
+    </div>
+
+    <div class="card" id="dashboardSection" style="display:none;">
+
+        <h2>Welcome Admin!</h2>
+
+        <h3>Total Complaints: <span id="totalComplaints">0</span></h3>
+
+        <button onclick="showComplaints()">View Complaints</button>
+        <button onclick="adminLogout()">Logout</button>
+
+        <div id="complaintList"></div>
+
+    </div>
+
+</div>
+
+<footer>
+    <p>Smart Civic Issue Reporter Project</p>
+</footer>
+
+<script src="admin.js"></script>
+
+</body>
+</html>
