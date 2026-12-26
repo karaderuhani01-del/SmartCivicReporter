@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Smart Civic Reporter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    
+
+<div class="admin-dashboard">
+  
+
+
+    <div class="dashboard-header">
+        <h1>Admin Dashboard</h1>
+        <p>Smart Civic Issue Reporter</p>
+        <p>Welcome, Administrator!</p>
+    </div>
+
+    <div class="dashboard-cards">
+
+        <div class="dashboard-card">
+            <h3>Total Complaints</h3>
+            <p id="totalComplaints">0</p>
+        </div>
+
+        <div class="dashboard-card">
+            <h3>Pending Complaints</h3>
+            <p id="pendingComplaints">0</p>
+        </div>
+
+        <div class="dashboard-card">
+            <h3>Resolved Complaints</h3>
+            <p id="resolvedComplaints">0</p>
+        </div>
+
+    </div>
+
+    <div class="dashboard-section">
+        <h2>Complaint Management</h2>
+      
+<input
+    type="text"
+    id="dashboardSearch"
+    class="dashboard-search"
+    placeholder="Search complaint by ID, name or location..."
+>
+
+        <p>View and manage citizen complaints here.</p>
+    </div>
+
+</>
+
+    <h1>Smart Civic Issue Reporter</h1>
+    <p>Admin Dashboard</p>
+</>
+
+<div class="container">
+
+    <div class="card" id="loginSection">
+        <h2>Admin Login</h2>
+
+        <label>Username</label>
+        <input type="text" id="adminUsername" placeholder="Enter username">
+
+        <label>Password</label>
+        <input type="password" id="adminPassword" placeholder="Enter password">
+
+        <button onclick="adminLogin()">Login</button>
+        <p id="loginMessage"></p>
+    </div>
+
+    div class="card" id="dashboardSection">
+
+        <h2>Welcome Admin!</h2>
+
+        <h3>Total Complaints: <span id="totalComplaints">0</span></h3>
+
+        <button onclick="showComplaints()">View Complaints</button>
+        <button onclick="adminLogout()">Logout</button>
+<h2>Complaint Management</h2>
+
+<input
+    type="text"
+    id="dashboardSearch"
+    placeholder="Search by ID, Name, Mobile or Location..."
+>
+
+<select id="statusFilter">
+    <option value="All">All Complaints</option>
+    <option value="Pending">Pending</option>
+    <option value="In Progress">In Progress</option>
+    <option value="Resolved">Resolved</option>
+</select>
+        <div id="complaintList"></div>
+
+    </>
+
+</div>
+
+<footer>
+    <p>Smart Civic Issue Reporter Project</p>
+</footer>
+
+<script src="admin.js"></script>
+
+</body>
+</html>

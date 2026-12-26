@@ -1,0 +1,503 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f6f9;
+    color: #333;
+}
+
+header {
+    background: #1565c0;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+nav {
+    background: #0d47a1;
+    padding: 12px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+.container {
+    max-width: 900px;
+    margin: 25px auto;
+    padding: 15px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #ccc;
+}
+
+h2 {
+    color: #1565c0;
+    margin-bottom: 15px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    background: #1565c0;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0d47a1;
+}
+
+footer {
+    background: #1565c0;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Attractive Admin Dashboard */
+
+.admin-dashboard {
+    background: #f3f6fc;
+    min-height: 100vh;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+}
+
+.dashboard-header {
+    background: linear-gradient(135deg, #123c69, #1769aa);
+    color: white;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+    box-shadow: 0 5px 15px #0002;
+}
+
+.dashboard-header h1 {
+    margin: 0;
+    font-size: 25px;
+}
+
+.dashboard-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap:20px;
+}
+
+/* Professional Complaint Table */
+
+.complaint-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    margin-top: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.complaint-table th {
+    background: #123c69;
+    color: white;
+    padding: 14px;
+    text-align: left;
+}
+
+.complaint-table td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+    color: #333;
+}
+
+.complaint-table tr:hover {
+    background: #eef4fa;
+}
+
+.status-pending {
+    background: #fff3cd;
+    color: #856404;
+    padding: 6px 12px;
+    border-radius: 20px;
+}
+
+.status-resolved {
+    background: #d4edda;
+    color: #155724;
+    padding: 6px 12px;
+    border-radius: 20px;
+}
+body {
+    background: #eaf2ff !important;
+}
+
+.dashboard-header {
+    background: #123c69 !important;
+    color: white !important;
+    padding: 25px !important;
+    border-radius: 15px !important;
+}
+
+/* Attractive Complaint Form */
+
+.complaint-card {
+    max-width: 600px;
+    margin: 35px auto;
+    padding: 28px;
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+    border: 1px solid #e3eaf3;
+}
+
+.form-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.form-icon {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.form-heading h2 {
+    color: #123b70;
+    font-size: 27px;
+    margin: 8px 0;
+}
+
+.form-heading p {
+    color: #68778b;
+}
+
+.form-section-title {
+    color: #123b70;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 12px;
+    background: #edf4fc;
+    border-left: 4px solid #1769aa;
+    border-radius: 8px;
+    margin: 22px 0 16px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    color: #243b55;
+    font-weight: bold;
+    margin-bottom: 9px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #cbd7e5;
+    border-radius: 10px;
+    font-size: 15px;
+    background: #f9fbfe;
+    box-sizing: border-box;
+    outline: none;
+    font-family: Arial, sans-serif;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #1769aa;
+    box-shadow: 0 0 0 3px rgba(23,105,170,0.12);
+    background: white;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.upload-box {
+    padding: 16px;
+    background: #f4f8fd;
+    border: 1px dashed #1769aa;
+    border-radius: 12px;
+}
+
+#photoPreview {
+    display: none;
+    max-width: 100%;
+    height: auto;
+    margin-top: 15px;
+    border-radius: 12px;
+}
+
+.submit-btn {
+    width: 100%;
+   
+/* ===== MODERN ADMIN DASHBOARD ===== */
+
+#dashboardSection {
+    background: #f4f7ff;
+    padding: 25px;
+    border-radius: 18px;
+}
+
+#dashboardSection h2 {
+    color: #102b55;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+#dashboardSection h3 {
+    color: #173b70;
+}
+
+.dashboard-search,
+#dashboardSearch,
+#statusFilter {
+    width: 100%;
+    padding: 14px;
+    margin: 10px 0;
+    border: 2px solid #d5e2f5;
+    border-radius: 12px;
+    background: white;
+    font-size: 16px;
+    box-sizing: border-box;
+    outline: none;
+}
+
+#dashboardSearch:focus,
+#statusFilter:focus {
+    border-color: #2478ed;
+}
+
+#dashboardSection button {
+    background: #1769e0;
+    color: white;
+    border: none;
+    padding: 13px 22px;
+    border-radius: 10px;
+    font-size: 16px;
+    margin: 8px 5px;
+    cursor: pointer;
+}
+
+#dashboardSection button:hover {
+    background: #104da8;
+}
+
+.complaint-card {
+    background: white;
+    border: 1px solid #dce6f5;
+    border-left: 5px solid #2478ed;
+    border-radius: 15px;
+    padding: 20px;
+    margin: 18px 0;
+    box-shadow: 0 5px 18px rgba(20, 55, 100, 0.08);
+}
+
+.complaint-card h3 {
+    color: #1769e0;
+    font-size: 19px;
+    margin-bottom: 15px;
+}
+
+.complaint-card p {
+    color: #26364d;
+    font-size: 15px;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+
+.complaint-card select {
+    padding: 10px;
+    border: 1px solid #b9cce8;
+    border-radius: 9px;
+    background: #f4f7ff;
+    font-size: 15px;
+    max-width: 100%;
+}
+
+#loginSection {
+    max-width: 420px;
+    margin: 35px auto;
+    padding: 25px;
+    border-radius: 18px;
+    background: white;
+    box-shadow: 0 8px 25px rgba(0, 40, 90, 0.12);
+}
+
+@media (max-width: 600px) {
+    #dashboardSection {
+        padding: 15px;
+    }
+
+    #dashboardSection h2 {
+        font-size: 23px;
+    }
+
+    .complaint-card {
+        padding: 15px;
+    }
+}
+ padding: 16px;
+    background: linear-gradient(135deg, #123b70, #2185cf);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(18,59,112,0.25);
+}
+
+.form-note {
+    text-align: center;
+    color: #718096;
+    font-size: 13px;
+    margin-top: 18px;
+}
+
+@media (max-width: 600px) {
+    .complaint-card {
+        margin: 18px 10px;
+        padding: 20px 15px;
+    }
+
+    .form-heading h2 {
+        font-size: 23px;
+    }
+}
+
+/* ===== PREMIUM COMPLAINT FORM DESIGN ===== */
+
+#issueForm {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 8px 28px rgba(20, 55, 100, 0.10);
+}
+
+#issueForm .form-section-title {
+    background: #eaf3ff;
+    color: #123b70;
+    padding: 15px;
+    border-radius: 12px;
+    font-size: 19px;
+    font-weight: bold;
+    margin: 22px 0 18px;
+    border-left: 5px solid #2478ed;
+}
+
+#issueForm .form-group {
+    margin-bottom: 20px;
+}
+
+#issueForm label {
+    display: block;
+    color: #193451;
+    font-weight: 600;
+    margin-bottom: 9px;
+    font-size: 16px;
+}
+
+#issueForm input,
+#issueForm select,
+#issueForm textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1.5px solid #d5dfeb;
+    border-radius: 12px;
+    background: #f9fbff;
+    font-size: 16px;
+    box-sizing: border-box;
+    outline: none;
+    transition: 0.3s;
+}
+
+#issueForm input:focus,
+#issueForm select:focus,
+#issueForm textarea:focus {
+    border-color: #2478ed;
+    background: #ffffff;
+    box-shadow: 0 0 0 3px rgba(36, 120, 237, 0.12);
+}
+
+#issueForm textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+#issueForm input[type="file"] {
+    background: #eef5ff;
+    border: 2px dashed #8bb8f0;
+    padding: 18px;
+}
+
+#photoPreview {
+    max-width: 100%;
+    height: auto;
+    margin-top: 15px;
+    border-radius: 12px;
+    border: 2px solid #d5e5fa;
+}
+
+#issueForm button[type="submit"] {
+    width: 100%;
+    padding: 17px;
+    background: linear-gradient(135deg, #1769c2, #123b70);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+    box-shadow: 0 5px 14px rgba(18, 59, 112, 0.2);
+}
+
+#issueForm button[type="submit"]:active {
+    transform: scale(0.98);
+}
+
+@media (max-width: 600px) {
+    #issueForm {
+        padding: 16px;
+    }
+
+    #issueForm input,
+    #issueForm select,
+    #issueForm textarea {
+        font-size: 15px;
+        padding: 13px;
+    }
+}
+
